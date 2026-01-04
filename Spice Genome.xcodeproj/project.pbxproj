@@ -1,0 +1,427 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3B336F6B2F0ADC7D00ECD6F7 /* WebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B336F6A2F0ADC7D00ECD6F7 /* WebView.swift */; };
+		608EA7632F0088FA00E49A51 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 608EA75E2F0088FA00E49A51 /* Assets.xcassets */; };
+		608EA7642F0088FA00E49A51 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA75F2F0088FA00E49A51 /* ContentView.swift */; };
+		608EA7652F0088FA00E49A51 /* Spice_GenomeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA7612F0088FA00E49A51 /* Spice_GenomeApp.swift */; };
+		608EA7672F00890B00E49A51 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA7662F00890B00E49A51 /* Model.swift */; };
+		608EA7692F008A3300E49A51 /* SpiceRoastManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA7682F008A3200E49A51 /* SpiceRoastManager.swift */; };
+		608EA76B2F008B1E00E49A51 /* SpiceRoastListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA76A2F008B1E00E49A51 /* SpiceRoastListView.swift */; };
+		608EA76D2F008B2B00E49A51 /* SpiceRoastAddEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA76C2F008B2B00E49A51 /* SpiceRoastAddEditView.swift */; };
+		608EA76F2F008BEA00E49A51 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA76E2F008BEA00E49A51 /* MainTabView.swift */; };
+		608EA7712F008D3D00E49A51 /* SpiceBloomManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA7702F008D3D00E49A51 /* SpiceBloomManager.swift */; };
+		608EA7732F008DE200E49A51 /* SpiceBloomListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA7722F008DE200E49A51 /* SpiceBloomListView.swift */; };
+		608EA7752F008DF100E49A51 /* SpiceBloomAddEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA7742F008DF100E49A51 /* SpiceBloomAddEditView.swift */; };
+		608EA7772F008F2600E49A51 /* SpiceShelfManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA7762F008F2600E49A51 /* SpiceShelfManager.swift */; };
+		608EA7792F008F8000E49A51 /* SpiceShelfListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA7782F008F8000E49A51 /* SpiceShelfListView.swift */; };
+		608EA77B2F008F8F00E49A51 /* SpiceShelfAddEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA77A2F008F8F00E49A51 /* SpiceShelfAddEditView.swift */; };
+		608EA7812F00901400E49A51 /* SpicePairingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA7802F00901400E49A51 /* SpicePairingManager.swift */; };
+		608EA7832F00904500E49A51 /* SpicePairingListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA7822F00904500E49A51 /* SpicePairingListView.swift */; };
+		608EA7872F00906200E49A51 /* SpicePairingAddEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA7862F00906200E49A51 /* SpicePairingAddEditView.swift */; };
+		608EA7892F00912900E49A51 /* AnalysisDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608EA7882F00912900E49A51 /* AnalysisDashboardView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3B336F6A2F0ADC7D00ECD6F7 /* WebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebView.swift; sourceTree = "<group>"; };
+		3B336F6C2F0ADCAC00ECD6F7 /* Spice-Genome-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Spice-Genome-Info.plist"; sourceTree = SOURCE_ROOT; };
+		608EA74F2F0088E200E49A51 /* Spice Genome.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Spice Genome.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		608EA75E2F0088FA00E49A51 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		608EA75F2F0088FA00E49A51 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		608EA7602F0088FA00E49A51 /* Spice_Genome.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Spice_Genome.entitlements; sourceTree = "<group>"; };
+		608EA7612F0088FA00E49A51 /* Spice_GenomeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Spice_GenomeApp.swift; sourceTree = "<group>"; };
+		608EA7662F00890B00E49A51 /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		608EA7682F008A3200E49A51 /* SpiceRoastManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpiceRoastManager.swift; sourceTree = "<group>"; };
+		608EA76A2F008B1E00E49A51 /* SpiceRoastListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpiceRoastListView.swift; sourceTree = "<group>"; };
+		608EA76C2F008B2B00E49A51 /* SpiceRoastAddEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpiceRoastAddEditView.swift; sourceTree = "<group>"; };
+		608EA76E2F008BEA00E49A51 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		608EA7702F008D3D00E49A51 /* SpiceBloomManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpiceBloomManager.swift; sourceTree = "<group>"; };
+		608EA7722F008DE200E49A51 /* SpiceBloomListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpiceBloomListView.swift; sourceTree = "<group>"; };
+		608EA7742F008DF100E49A51 /* SpiceBloomAddEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpiceBloomAddEditView.swift; sourceTree = "<group>"; };
+		608EA7762F008F2600E49A51 /* SpiceShelfManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpiceShelfManager.swift; sourceTree = "<group>"; };
+		608EA7782F008F8000E49A51 /* SpiceShelfListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpiceShelfListView.swift; sourceTree = "<group>"; };
+		608EA77A2F008F8F00E49A51 /* SpiceShelfAddEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpiceShelfAddEditView.swift; sourceTree = "<group>"; };
+		608EA7802F00901400E49A51 /* SpicePairingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpicePairingManager.swift; sourceTree = "<group>"; };
+		608EA7822F00904500E49A51 /* SpicePairingListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpicePairingListView.swift; sourceTree = "<group>"; };
+		608EA7862F00906200E49A51 /* SpicePairingAddEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpicePairingAddEditView.swift; sourceTree = "<group>"; };
+		608EA7882F00912900E49A51 /* AnalysisDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisDashboardView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		608EA74C2F0088E200E49A51 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		608EA7462F0088E100E49A51 = {
+			isa = PBXGroup;
+			children = (
+				608EA7622F0088FA00E49A51 /* Spice Genome */,
+				608EA7502F0088E200E49A51 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		608EA7502F0088E200E49A51 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				608EA74F2F0088E200E49A51 /* Spice Genome.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		608EA7622F0088FA00E49A51 /* Spice Genome */ = {
+			isa = PBXGroup;
+			children = (
+				3B336F6C2F0ADCAC00ECD6F7 /* Spice-Genome-Info.plist */,
+				3B336F6A2F0ADC7D00ECD6F7 /* WebView.swift */,
+				608EA7612F0088FA00E49A51 /* Spice_GenomeApp.swift */,
+				608EA76E2F008BEA00E49A51 /* MainTabView.swift */,
+				608EA75F2F0088FA00E49A51 /* ContentView.swift */,
+				608EA7662F00890B00E49A51 /* Model.swift */,
+				608EA7682F008A3200E49A51 /* SpiceRoastManager.swift */,
+				608EA76A2F008B1E00E49A51 /* SpiceRoastListView.swift */,
+				608EA76C2F008B2B00E49A51 /* SpiceRoastAddEditView.swift */,
+				608EA7702F008D3D00E49A51 /* SpiceBloomManager.swift */,
+				608EA7722F008DE200E49A51 /* SpiceBloomListView.swift */,
+				608EA7742F008DF100E49A51 /* SpiceBloomAddEditView.swift */,
+				608EA7762F008F2600E49A51 /* SpiceShelfManager.swift */,
+				608EA7782F008F8000E49A51 /* SpiceShelfListView.swift */,
+				608EA77A2F008F8F00E49A51 /* SpiceShelfAddEditView.swift */,
+				608EA7802F00901400E49A51 /* SpicePairingManager.swift */,
+				608EA7822F00904500E49A51 /* SpicePairingListView.swift */,
+				608EA7862F00906200E49A51 /* SpicePairingAddEditView.swift */,
+				608EA7882F00912900E49A51 /* AnalysisDashboardView.swift */,
+				608EA75E2F0088FA00E49A51 /* Assets.xcassets */,
+				608EA7602F0088FA00E49A51 /* Spice_Genome.entitlements */,
+			);
+			path = "Spice Genome";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		608EA74E2F0088E200E49A51 /* Spice Genome */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 608EA75B2F0088E900E49A51 /* Build configuration list for PBXNativeTarget "Spice Genome" */;
+			buildPhases = (
+				608EA74B2F0088E200E49A51 /* Sources */,
+				608EA74C2F0088E200E49A51 /* Frameworks */,
+				608EA74D2F0088E200E49A51 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Spice Genome";
+			packageProductDependencies = (
+			);
+			productName = "Spice Genome";
+			productReference = 608EA74F2F0088E200E49A51 /* Spice Genome.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		608EA7472F0088E100E49A51 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					608EA74E2F0088E200E49A51 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = 608EA74A2F0088E100E49A51 /* Build configuration list for PBXProject "Spice Genome" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 608EA7462F0088E100E49A51;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 608EA7502F0088E200E49A51 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				608EA74E2F0088E200E49A51 /* Spice Genome */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		608EA74D2F0088E200E49A51 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				608EA7632F0088FA00E49A51 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		608EA74B2F0088E200E49A51 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				608EA7892F00912900E49A51 /* AnalysisDashboardView.swift in Sources */,
+				608EA7872F00906200E49A51 /* SpicePairingAddEditView.swift in Sources */,
+				608EA76B2F008B1E00E49A51 /* SpiceRoastListView.swift in Sources */,
+				608EA7752F008DF100E49A51 /* SpiceBloomAddEditView.swift in Sources */,
+				608EA7732F008DE200E49A51 /* SpiceBloomListView.swift in Sources */,
+				608EA7832F00904500E49A51 /* SpicePairingListView.swift in Sources */,
+				608EA76D2F008B2B00E49A51 /* SpiceRoastAddEditView.swift in Sources */,
+				608EA7712F008D3D00E49A51 /* SpiceBloomManager.swift in Sources */,
+				608EA7772F008F2600E49A51 /* SpiceShelfManager.swift in Sources */,
+				608EA7672F00890B00E49A51 /* Model.swift in Sources */,
+				608EA77B2F008F8F00E49A51 /* SpiceShelfAddEditView.swift in Sources */,
+				608EA7642F0088FA00E49A51 /* ContentView.swift in Sources */,
+				608EA7792F008F8000E49A51 /* SpiceShelfListView.swift in Sources */,
+				608EA76F2F008BEA00E49A51 /* MainTabView.swift in Sources */,
+				608EA7812F00901400E49A51 /* SpicePairingManager.swift in Sources */,
+				3B336F6B2F0ADC7D00ECD6F7 /* WebView.swift in Sources */,
+				608EA7692F008A3300E49A51 /* SpiceRoastManager.swift in Sources */,
+				608EA7652F0088FA00E49A51 /* Spice_GenomeApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		608EA7592F0088E900E49A51 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		608EA75A2F0088E900E49A51 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		608EA75C2F0088E900E49A51 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Spice Genome/Spice_Genome.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DUVWRCBLJM;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Spice-Genome-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Spice Genome";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Spice-Genome";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		608EA75D2F0088E900E49A51 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Spice Genome/Spice_Genome.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DUVWRCBLJM;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Spice-Genome-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Spice Genome";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Spice-Genome";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		608EA74A2F0088E100E49A51 /* Build configuration list for PBXProject "Spice Genome" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				608EA7592F0088E900E49A51 /* Debug */,
+				608EA75A2F0088E900E49A51 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		608EA75B2F0088E900E49A51 /* Build configuration list for PBXNativeTarget "Spice Genome" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				608EA75C2F0088E900E49A51 /* Debug */,
+				608EA75D2F0088E900E49A51 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 608EA7472F0088E100E49A51 /* Project object */;
+}
